@@ -21,6 +21,11 @@
     <!-- The name of the Klingon Assistant application. -->
     <string name="app_name">boQwI\'</string>
 
+    <!-- The string for displaying the app and database versions in the side menu. -->
+    <string name="app_version">%1$s</string>
+    <string name="app_and_db_versions">%1$s [db %2$s]</string>
+    <string name="database_upgrade_available">db %1$s disponibile</string>
+
     <!-- Messages for database creation and upgrade. -->
     <string name="database_created">Database v%1$s creato.</string>
     <string name="database_upgraded">Database aggiornato da v%1$s a v%2$s.</string>
@@ -61,6 +66,10 @@
     <string name="no_results"><![CDATA[No results found for &lt;<b>%s</b>&gt;.]]></string>
 
     <!-- Other menu items. -->
+    <string name="menu_lessons">Lezioni (deprecato)</string>
+    <string name="menu_kwotd">Scarica KWOTD (beta)</string>
+    <string name="menu_update_db">Controlla aggiornamenti database (beta)</string>
+    <string name="menu_autotranslate">Elenco definizioni autotradotte (beta)</string>
     <string name="menu_about">boQwI\' - Help</string>
     <string name="menu_preferences">Preferenze</string>
     <string name="menu_reference">Riferimenti</string>
@@ -82,13 +91,22 @@
     <string name="menu_kag">Comunicazioni KAG</string>
     <string name="menu_kidc">Klingon Imperial Forums</string>
 
+    <!-- Social networks. -->
+    <string name="menu_social_network">Social network</string>
+
     <!-- Media. -->
     <string name="media_1_title">Lezioni Klingon</string>
+    <string name="media_1_list_id">PLJrTr05h0I0OcaX5G6_5TCuIisvS4Xed6</string>
     <string name="media_2_title">Frasi per conversazioni</string>
+    <string name="media_2_list_id">PLJrTr05h0I0MazOxYJq47Eqdsa9F2glPg</string>
     <string name="media_3_title">Comandi in battaglia</string>
+    <string name="media_3_list_id">PLJrTr05h0I0Mwfo-f1YJv1VC7pNgiqicp</string>
     <string name="media_4_title">Altri comandi</string>
+    <string name="media_4_list_id">PLJrTr05h0I0PuQHLzrhp0n4TXsOZVzYzo</string>
     <string name="media_5_title">Maledizioni</string>
+    <string name="media_5_list_id">PLJrTr05h0I0NHU5zsb7rd7Vz0Ed_4hLhg</string>
     <string name="media_6_title">Altre frasi e parole</string>
+    <string name="media_6_list_id">PLJrTr05h0I0MsVYmwqMCXp8rwDjSKZzWC</string>
 
     <!-- Classes of phrases. -->
     <string name="empire_union_day">Giorno dell\'Empire Union</string>
@@ -111,13 +129,19 @@
 
     <!-- Strings for the Preferences settings. -->
     <string name="klingon_assistant_settings">boQwI\' Impostazioni</string>
+      <!--
+      <string name="tutorial_preferences">Tutorial</string>
+        <string name="run_tutorial_preference_title">Abilita tutorial</string>
+        <string name="run_tutorial_preference_summary">Esegui il tutorial al prossimo avvio dell\'app (richiede Android 4.1+).</string>
+      -->
       <string name="language_preferences">Preferenze di linguaggio</string>
         <string name="klingon_ui_preference_title">Klingon UI</string>
         <string name="klingon_ui_preference_summary">Usa {tlhIngan Hol} per il linguggio per l\'interfaccia utente.</string>
         <string name="klingon_font_preference_title">{pIqaD}</string>
         <string name="klingon_font_preference_summary">Visualizza il testo Klingon usando {pIqaD}.</string>
-        <string name="show_secondary_language_preference_title">Visualizza le definizioni tedesche</string>
-        <string name="show_secondary_language_preference_summary">Visualizza traduzioni tedesche delle definizioni.</string>
+        <string name="show_secondary_language_preference_title">Mostra definizioni non in inglese</string>
+        <string name="show_secondary_language_preference_summary">Visualizza la traduzione delle definizioni in una lingua diversa dall\'inglese.</string>
+        <string name="secondary_language_italian">Italiano</string>
       <string name="input_preferences">Preferenze di inserimento</string>
         <string name="xifan_hol_preference_title">Abilita \"xifan hol\" inserimento</string>
         <string name="xifan_hol_preference_summary">Accetta l\'inserimento di  \"x\" per {tlh}, \"f\" per {ng}, etc.</string>
@@ -131,12 +155,58 @@
         <string name="show_transitivity_preference_summary">Visualizza \"best guess\" circa quando un verbo diventa oggetto.</string>
         <string name="show_additional_information_preference_title">Visualizza informazioni addizionali</string>
         <string name="show_additional_information_preference_summary">Visualizza note o giochi di parole dettagliati, scherzi, errori, etc.</string>
+        <string name="kwotd_preference_title">Notifica KWOTD</string>
+        <string name="kwotd_preference_summary">Notifica quando è disponibile una nuova Klingon Word of the Day (KWOTD) dal server hol.kag.org. Richiede connessione Internet e permesso di notifiche.</string>
+        <string name="update_db_preference_title">Aggiorna database online</string>
+        <string name="update_db_preference_summary">Aggiorna il database quando è disponibile una nuova versione dal server github.io. Richiede connessione Internet.</string>
+      <string name="under_construction_preferences">In costruzione</string>
+        <string name="show_unsupported_features_preference_title">Funzionalità non supportate</string>
+        <string name="show_unsupported_features_preference_summary">Non selezionare se non sei un beta tester.</string>
+      <string name="changelog_preferences">Changelog</string>
+        <string name="data_changelog_preference_title">Database</string>
+        <string name="data_changelog_preference_summary">Apri la cronologia commit GitHub del database.</string>
+        <string name="code_changelog_preference_title">App</string>
+        <string name="code_changelog_preference_summary">Apri la cronologia commit GitHub dell\'app.</string>
 
     <string name="warning">Attenzione</string>
     <string name="change_ui_language_warning">Cambiando l\'interfaccia della lingua potrebbe non avere effetto sino a quando l\'applicazione non verrà riavviata.\n\nVuoi continuare?</string>
 
+    <!-- Choices for showing Klingon text using {pIqaD}. -->
+    <string name="font_latin">Disattivato</string>
+    <string name="font_tng">Stile TNG</string>
+    <string name="font_dsc">Stile DSC</string>
+    <string name="font_core">Stile \"Sans-serif\"</string>
+
+    <!-- Choices for secondary languages. -->
+    <string name="secondary_language_none">Nessuna</string>
+    <string name="secondary_language_german">Tedesco</string>
+    <string name="secondary_language_persian">Persiano (beta)</string>
+    <string name="secondary_language_russian">Russo (beta)</string>
+    <string name="secondary_language_swedish">Svedese (beta)</string>
+    <string name="secondary_language_chinese_hong_kong">Cinese di Hong Kong (beta)</string>
+    <string name="secondary_language_portuguese">Portoghese</string>
+    <string name="secondary_language_finnish">Finlandese</string>
+    <string name="secondary_language_french">Francese (beta)</string>
+
+    <!-- Entry parts of speech and attributes. -->
+    <string name="pos_noun">n</string>
+    <string name="pos_number">num</string>
+    <string name="pos_name">name</string>
+    <string name="pos_pronoun">pro</string>
+    <string name="pos_verb">v</string>
+    <string name="pos_adv">avv</string>
+    <string name="pos_conj">cong</string>
+    <string name="pos_ques">ques</string>
+    <string name="pos_excl">escl</string>
+    <string name="attribute_separator">, </string>
+    <string name="attribute_archaic">arcaico</string>
+    <string name="attribute_regional">regionale</string>
+    <string name="attribute_slang">gergale</string>
+    <string name="homophone_number">def\'n</string>
+
     <!-- Metadata labels and descriptions. -->
     <string name="label_see_alt_entry">Guarda</string>
+    <string name="label_english">Inglese</string>
     <string name="label_german">Tedesco</string>
     <string name="label_synonyms">Sinonimi</string>
     <string name="label_antonyms">Contrati</string>
@@ -161,5 +231,46 @@
     <string name="info_singular_form">questa parola ha forma plurale intrinseca in %1$s.</string>
     <string name="warning_hypothetical">Attenzione: Questo dato è ipotetico. Usare con cautela!</string>
     <string name="warning_extended_canon">Attenzione: Questo inserimento viene da una regola estesa. Usare con cautela!</string>
+
+    <!-- Bottom navigation menu. -->
+    <string name="menu_previous">Precedente</string>
+    <string name="menu_random">Casuale</string>
+    <string name="menu_next">Successivo</string>
+
+    <!-- Buttons for lessons. -->
+    <string name="button_check_answer">Controlla risposta</string>
+    <string name="button_check_answer_correct">Corretto!</string>
+    <string name="button_check_answer_incorrect">Sbagliato!</string>
+    <string name="button_continue">Continua</string>
+    <string name="button_go_back_one_section">Torna alla sezione precedente</string>
+    <string name="button_redo_section">Ripeti questa sezione</string>
+    <string name="button_next_section">Continua alla sezione successiva</string>
+    <string name="button_next_lesson">Continua alla lezione successiva</string>
+    <string name="button_next_unit">Continua all\'unità successiva</string>
+    <string name="exit_lesson_confirmation">Sei sicuro di voler uscire da questa lezione? Tutti i progressi andranno persi.</string>
+    <string name="exit_lesson_yes">Sì</string>
+    <string name="exit_lesson_no">No</string>
+
+    <!-- KWOTD notification. -->
+    <string name="kwotd_footer"><![CDATA[Klingon Word of the Day offerta da <b>Hol \'ampaS</b>]]></string>
+    <string name="kwotd_requires_internet">La KWOTD verrà scaricata quando sarà disponibile una connessione Internet.</string>
+    <string name="kwotd_requires_notifications_permission">KWOTD richiede il permesso di notifiche.</string>
+    <string name="kwotd_fetching">Scaricamento KWOTD dal server KAG in corso...</string>
+    <string name="kwotd_one_off_job_failed">Impossibile scaricare la KWOTD dal server KAG.</string>
+    <string name="kwotd_notification_channel_name">Klingon Word of the Day</string>
+
+    <!-- Update database notification. -->
+    <string name="update_db_requires_internet">Verrà controllata la disponibilità di un aggiornamento del database quando sarà disponibile una connessione Internet.</string>
+    <string name="update_db_fetching">Controllo aggiornamento database in corso...</string>
+
+    <!-- Features in development. -->
+    <string name="account_register">Registra un account</string>
+    <string name="account_exists">L\'account esiste già</string>
+    <string name="account_login">Accedi</string>
+    <string name="account_logout">Esci</string>
+
+    <!-- From the generated app, can probably delete. -->
+    <string name="navigation_drawer_open">Apri il menu di navigazione</string>
+    <string name="navigation_drawer_close">Chiudi il menu di navigazione</string>
 
 </resources>
