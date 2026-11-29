@@ -45,6 +45,7 @@
     <item>@string/secondary_language_chinese_hong_kong</item>
     <item>@string/secondary_language_persian</item>
     <item>@string/secondary_language_french</item>
+    <item>@string/secondary_language_italian</item>
   </string-array>
 
   <string-array name="secondaryLanguageChoicesValues">
@@ -57,5 +58,6 @@
     <item>zh-HK</item>
     <item>fa</item>
     <item>fr</item>
+    <item>it</item>
   </string-array>
 </resources>

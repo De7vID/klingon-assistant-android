@@ -520,6 +520,9 @@ public class EntryActivity extends BaseActivity
                 case "fr":
                   definitionTranslation = mEntry.getDefinition_FR();
                   break;
+                case "it":
+                  definitionTranslation = mEntry.getDefinition_IT();
+                  break;
               }
               // Open a form with fields filled in.
               SubmitCorrectionTask submitCorrectionTask = new SubmitCorrectionTask();

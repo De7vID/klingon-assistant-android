@@ -98,6 +98,10 @@ public class KlingonContentDatabase {
   public static final String KEY_NOTES_FR = "notes_fr";
   public static final String KEY_EXAMPLES_FR = "examples_fr";
   public static final String KEY_SEARCH_TAGS_FR = "search_tags_fr";
+  public static final String KEY_DEFINITION_IT = "definition_it";
+  public static final String KEY_NOTES_IT = "notes_it";
+  public static final String KEY_EXAMPLES_IT = "examples_it";
+  public static final String KEY_SEARCH_TAGS_IT = "search_tags_it";
 
   // The order of the keys to access the columns.
   public static final int COLUMN_ID = 0;
@@ -147,6 +151,10 @@ public class KlingonContentDatabase {
   public static final int COLUMN_NOTES_FR = 42;
   public static final int COLUMN_EXAMPLES_FR = 43;
   public static final int COLUMN_SEARCH_TAGS_FR = 44;
+  public static final int COLUMN_DEFINITION_IT = 45;
+  public static final int COLUMN_NOTES_IT = 46;
+  public static final int COLUMN_EXAMPLES_IT = 47;
+  public static final int COLUMN_SEARCH_TAGS_IT = 48;
 
   // All keys.
   public static final String[] ALL_KEYS = {
@@ -195,6 +203,10 @@ public class KlingonContentDatabase {
     KEY_NOTES_FR,
     KEY_EXAMPLES_FR,
     KEY_SEARCH_TAGS_FR,
+    KEY_DEFINITION_IT,
+    KEY_NOTES_IT,
+    KEY_EXAMPLES_IT,
+    KEY_SEARCH_TAGS_IT,
   };
 
   // The name of the database and the database object for accessing it.
@@ -222,7 +234,7 @@ public class KlingonContentDatabase {
   // the IDs of the first entry and one past the ID of the last non-hypothetical,
   // non-extended-canon entry in the database, respectively.
   private static final int ID_OF_FIRST_ENTRY = 10000;
-  private static final int ID_OF_FIRST_EXTRA_ENTRY = 15678;
+  private static final int ID_OF_FIRST_EXTRA_ENTRY = 15847;
 
   private final KlingonDatabaseOpenHelper mDatabaseOpenHelper;
   private static final HashMap<String, String> mColumnMap = buildColumnMap();
@@ -876,6 +888,12 @@ public class KlingonContentDatabase {
                   ? KlingonContentDatabase.KEY_SEARCH_TAGS_FR
                   : KlingonContentDatabase.KEY_DEFINITION_FR;
           break;
+        case "it":
+          key =
+              useSearchTags
+                  ? KlingonContentDatabase.KEY_SEARCH_TAGS_IT
+                  : KlingonContentDatabase.KEY_DEFINITION_IT;
+          break;
       }
     }
 
@@ -1180,6 +1198,10 @@ public class KlingonContentDatabase {
       entry.getNotes_FR(),
       entry.getExamples_FR(),
       entry.getSearchTags_FR(),
+      entry.getDefinition_IT(),
+      entry.getNotes_IT(),
+      entry.getExamples_IT(),
+      entry.getSearchTags_IT(),
     };
   }
 
@@ -1230,6 +1252,10 @@ public class KlingonContentDatabase {
       entry.getNotes_FR(),
       entry.getExamples_FR(),
       entry.getSearchTags_FR(),
+      entry.getDefinition_IT(),
+      entry.getNotes_IT(),
+      entry.getExamples_IT(),
+      entry.getSearchTags_IT(),
     };
   }
 
