@@ -427,6 +427,10 @@ public class KlingonContentProvider extends ContentProvider {
     private String mNotes_FR = "";
     private String mExamples_FR = "";
     private String mSearchTags_FR = "";
+    private String mDefinition_IT = "";
+    private String mNotes_IT = "";
+    private String mExamples_IT = "";
+    private String mSearchTags_IT = "";
 
     // Part of speech metadata.
     private enum BasePartOfSpeechEnum {
@@ -636,6 +640,11 @@ public class KlingonContentProvider extends ContentProvider {
       mNotes_FR = cursor.getString(KlingonContentDatabase.COLUMN_NOTES_FR);
       mExamples_FR = cursor.getString(KlingonContentDatabase.COLUMN_EXAMPLES_FR);
       mSearchTags_FR = cursor.getString(KlingonContentDatabase.COLUMN_SEARCH_TAGS_FR);
+
+      mDefinition_IT = cursor.getString(KlingonContentDatabase.COLUMN_DEFINITION_IT);
+      mNotes_IT = cursor.getString(KlingonContentDatabase.COLUMN_NOTES_IT);
+      mExamples_IT = cursor.getString(KlingonContentDatabase.COLUMN_EXAMPLES_IT);
+      mSearchTags_IT = cursor.getString(KlingonContentDatabase.COLUMN_SEARCH_TAGS_IT);
 
       mSynonyms = cursor.getString(KlingonContentDatabase.COLUMN_SYNONYMS);
       mAntonyms = cursor.getString(KlingonContentDatabase.COLUMN_ANTONYMS);
@@ -1192,6 +1201,8 @@ public class KlingonContentProvider extends ContentProvider {
           return getDefinition_FI();
         case "fr":
           return getDefinition_FR();
+        case "it":
+          return getDefinition_IT();
         default:
           // All definitions should exist (even if they are autotranslated), so this should never
           // be reached, but in case it is, return the English definition by default.
@@ -1449,6 +1460,30 @@ public class KlingonContentProvider extends ContentProvider {
       return (mSearchTags_FR == null) ? "" : mSearchTags_FR;
     }
 
+    public String getDefinition_IT() {
+      // If there is no Italian definition, the cursor could've returned
+      // null, so that needs to be handled.
+      return (mDefinition_IT == null) ? "" : mDefinition_IT;
+    }
+
+    public String getNotes_IT() {
+      // If there are no Italian notes, the cursor could've returned
+      // null, so that needs to be handled.
+      return (mNotes_IT == null) ? "" : mNotes_IT;
+    }
+
+    public String getExamples_IT() {
+      // If there are no Italian examples, the cursor could've returned
+      // null, so that needs to be handled.
+      return (mExamples_IT == null) ? "" : mExamples_IT;
+    }
+
+    public String getSearchTags_IT() {
+      // If there are no Italian search tags, the cursor could've returned
+      // null, so that needs to be handled.
+      return (mSearchTags_IT == null) ? "" : mSearchTags_IT;
+    }
+
     public String getSynonyms() {
       return mSynonyms;
     }
@@ -1488,6 +1523,8 @@ public class KlingonContentProvider extends ContentProvider {
           return getNotes_FI();
         case "fr":
           return getNotes_FR();
+        case "it":
+          return getNotes_IT();
         default:
           // By default, return the English notes if other-language notes don't exist.
           return getNotes();
@@ -1546,6 +1583,8 @@ public class KlingonContentProvider extends ContentProvider {
           return getExamples_FI();
         case "fr":
           return getExamples_FR();
+        case "it":
+          return getExamples_IT();
         default:
           return getExamples();
       }
